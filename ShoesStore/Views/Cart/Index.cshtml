@@ -1,0 +1,92 @@
+﻿@{
+    ViewData["Title"] = "Shopping Cart";
+}
+
+<h2 class="fw-bold mb-4">Your Cart</h2>
+
+@if (false) // later we will check if cart has items
+{
+    <p>Your cart is empty.</p>
+}
+else
+{
+    <table class="table table-hover align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Example Item -->
+            <tr>
+                <td>
+                    <div class="d-flex align-items-center">
+                        <img src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/air-jordan-1.jpg" alt="Air Jordan 1" width="80" class="me-3 rounded">
+                        <div>
+                            <h6 class="mb-0">Air Jordan 1</h6>
+                            <small class="text-muted">Men’s Shoes</small>
+                        </div>
+                    </div>
+                </td>
+                <td>$150</td>
+                <td>
+                    <input type="number" value="1" class="form-control w-50" />
+                </td>
+                <td>$150</td>
+                <td>
+                    <button class="btn btn-sm btn-outline-danger">Remove</button>
+                </td>
+            </tr>
+
+            <!-- Another Example Item -->
+            <tr>
+                <td>
+                    <div class="d-flex align-items-center">
+                        <img src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/air-force-1.jpg" alt="Air Force 1" width="80" class="me-3 rounded">
+                        <div>
+                            <h6 class="mb-0">Air Force 1</h6>
+                            <small class="text-muted">Women’s Shoes</small>
+                        </div>
+                    </div>
+                </td>
+                <td>$120</td>
+                <td>
+                    <input type="number" value="2" class="form-control w-50" />
+                </td>
+                <td>$240</td>
+                <td>
+                    <button class="btn btn-sm btn-outline-danger">Remove</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Cart Summary -->
+    <div class="row mt-4">
+        <div class="col-md-6 offset-md-6">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="fw-bold">Order Summary</h5>
+                    <hr />
+                    <div class="d-flex justify-content-between">
+                        <span>Subtotal</span>
+                        <span>$390</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span>Shipping</span>
+                        <span>$10</span>
+                    </div>
+                    <div class="d-flex justify-content-between fw-bold fs-5 mt-2">
+                        <span>Total</span>
+                        <span>$400</span>
+                    </div>
+                    <a href="#" class="btn btn-dark w-100 mt-3">Proceed to Checkout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+}
